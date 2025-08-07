@@ -1,0 +1,26 @@
+//const BaseUrl = 'https://apnaecommerce.in/api/';
+const BaseUrl = 'https://ecom.equi.co.in/api/';
+
+const String login = 'login';
+const String register = 'customers';
+const String profileupdate = 'user-edit';
+const String callsupports = 'call-supports';
+const String editaddress = 'address';
+const String slider = 'slider';
+const String productApi = 'products';
+const String productsearch = 'productsearch';
+const String cart = 'cart';
+const String brandsapi = 'brands';
+const String purchasesapi = 'purchases';
+const String productcategory = 'product-subcate';
+const String categoriesapi = 'categories';
+const String subcategoriesapi = 'sub-categories';
+const String customerratings = 'customer-ratings';
+const String wishlist = 'wishlist/add';
+const String getwishlist = 'wishlist';
+const String productdetails = 'product-details';
+const String useredit = 'user-edit';
+const String policies = 'policies';
+const String returnitem = 'returnitem';
+const String rescategory = 'res-category';
+const String callsupport = 'call-support';

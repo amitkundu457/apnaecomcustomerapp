@@ -1,0 +1,2 @@
+C:/Users/sonuk/StudioProjects/com.apnaecom/android/app/.cxx/Debug/6s35605o/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/sonuk/StudioProjects/com.apnaecom/android/app/.cxx/Debug/6s35605o/armeabi-v7a/CMakeFiles/rebuild_cache.dir

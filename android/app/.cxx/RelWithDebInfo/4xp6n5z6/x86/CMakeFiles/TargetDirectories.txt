@@ -1,0 +1,2 @@
+C:/Users/sonuk/StudioProjects/com.apnaecom/android/app/.cxx/RelWithDebInfo/4xp6n5z6/x86/CMakeFiles/edit_cache.dir
+C:/Users/sonuk/StudioProjects/com.apnaecom/android/app/.cxx/RelWithDebInfo/4xp6n5z6/x86/CMakeFiles/rebuild_cache.dir
